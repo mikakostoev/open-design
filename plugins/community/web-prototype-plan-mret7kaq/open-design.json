@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "web-prototype-plan-mret7kaq",
+  "title": "Web Prototype — Plan",
+  "version": "0.1.0",
+  "description": "> **Status:** Draft for review. This is a *plan*, not the artifact. Once you approve the open questions below, we generate `index.html` from the Web Prototype seed.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
